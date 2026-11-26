@@ -1,10 +1,10 @@
 # Olá, eu sou o Luiz 👋
 
-Desenvolvedor em São Paulo. Comecei em **Delphi/Pascal**, com sistemas de retaguarda, caixa e emissão fiscal, e hoje construo produtos em **.NET** para o mercado imobiliário.
+Sou desenvolvedor em São Paulo e construí minha carreira acompanhando a evolução da tecnologia aplicada aos negócios. Comecei lá atrás com DataFlex e passei por uma fase intensa com Clipper e Delphi/Pascal, desenvolvendo sistemas de retaguarda, caixa e emissão fiscal para áreas exigentes como logística, comércio, indústria e agronegócio. Hoje, meu dia a dia é criar produtos em .NET para diferentes segmentos, carregando sempre a mesma filosofia: não importa o tamanho do sistema ou a linguagem escolhida, o que realmente faz a diferença é a informação.
 
 ## 🔭 No que estou trabalhando
-- **HabDot**: plataforma SaaS multitenant para controle de empreendimentos imobiliários, com maquete 3D, espelho de vendas e apps para corretores e moradores.
-- Visualização 3D de tabelas de vendas para empreendimentos, em TypeScript.
+- **PyrenoEmpreendimentos**: plataforma SaaS multitenant para controle de empreendimentos imobiliários, com maquete 3D, espelho de vendas e apps para corretores e moradores.
+- **PyrenoEPI**: plataforma SaaS multitenant para controle de EPI.
 
 ## 🛠️ Tecnologias
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
@@ -15,6 +15,7 @@ Desenvolvedor em São Paulo. Comecei em **Delphi/Pascal**, com sistemas de retag
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=flat&logo=keycloak&logoColor=white)
 ![Delphi](https://img.shields.io/badge/Delphi-EE1F35?style=flat&logo=delphi&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
 
 ## 📚 O que me interessa
 Clean Architecture, multitenancy, segurança por padrão, testes automatizados e aprendizado contínuo.
