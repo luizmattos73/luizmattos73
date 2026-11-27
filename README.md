@@ -5,6 +5,7 @@ Sou desenvolvedor em São Paulo e construí minha carreira acompanhando a evolu�
 ## 🔭 No que estou trabalhando
 - **PyrenoEmpreendimentos**: plataforma SaaS multitenant para controle de empreendimentos imobiliários, com maquete 3D, espelho de vendas e apps para corretores e moradores.
 - **PyrenoEPI**: plataforma SaaS multitenant para controle de EPI.
+- **PyrenoInventario**: plataforma SaaS multitenant para Inventario.
 
 ## 🛠️ Tecnologias
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
