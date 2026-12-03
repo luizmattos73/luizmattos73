@@ -1,6 +1,12 @@
 # Olá, eu sou o Luiz 👋
 
-Sou desenvolvedor em São Paulo e construí minha carreira acompanhando a evolução da tecnologia aplicada aos negócios. Comecei lá atrás com DataFlex e passei por uma fase intensa com Clipper e Delphi/Pascal, desenvolvendo sistemas de retaguarda, caixa e emissão fiscal para áreas exigentes como logística, comércio, indústria e agronegócio. Hoje, meu dia a dia é criar produtos em .NET para diferentes segmentos, carregando sempre a mesma filosofia: não importa o tamanho do sistema ou a linguagem escolhida, o que realmente faz a diferença é a informação.
+Sou desenvolvedor em São Paulo e construí minha trajetória profissional acompanhando a evolução da tecnologia e sua aplicação aos negócios.
+
+Iniciei minha carreira com DataFlex e, ao longo dos anos, trabalhei intensamente com Clipper e Delphi/Pascal, desenvolvendo sistemas de retaguarda, frente de caixa e automação fiscal e sistemas especialistas para segmentos como logística, comércio, indústria e agronegócio.
+
+Atualmente, concentro minha atuação no desenvolvimento de soluções e produtos utilizando o ecossistema .NET, atendendo a diferentes segmentos e desafios de negócio.
+
+Ao longo dessa trajetória, uma convicção permaneceu: tecnologias, linguagens e arquiteturas são ferramentas. O verdadeiro valor de um sistema está na capacidade de transformar dados em informação útil, conectar processos e apoiar decisões.
 
 ## 🔭 No que estou trabalhando
 - **PyrenoEmpreendimentos**: plataforma SaaS multitenant para controle de empreendimentos imobiliários, com maquete 3D, espelho de vendas e apps para corretores e moradores.
