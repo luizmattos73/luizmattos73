@@ -7,6 +7,7 @@ Sou desenvolvedor em São Paulo e construí minha carreira acompanhando a evolu�
 - **PyrenoEPI**: plataforma SaaS multitenant para controle de EPI.
 - **PyrenoInventario**: plataforma SaaS multitenant para Inventario.
 - **PyrenoClinicaMedica**: plataforma SaaS multitenant para Clinicas Medicas.
+- **PyrenoSegurança**: plataforma SaaS multitenant para Controle de Equipamentos de Segurança.
 
 ## 🛠️ Tecnologias
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
