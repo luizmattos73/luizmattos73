@@ -14,7 +14,7 @@ Ao longo dessa trajetória, uma convicção permaneceu: tecnologias, linguagens 
 - **PyrenoInventario**: plataforma SaaS multitenant para Inventario.
 - **PyrenoClinicaMedica**: plataforma SaaS multitenant para Clinicas Medicas.
 - **PyrenoSegurança**: plataforma SaaS multitenant para Controle de Equipamentos de Segurança.
-- **PyrenoDogsCats**: plataforma de adoção de pets.
+
 
 ## 🛠️ Tecnologias
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
